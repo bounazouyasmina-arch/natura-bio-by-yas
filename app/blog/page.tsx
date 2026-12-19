@@ -25,6 +25,13 @@ const articles = [
     featured: true,
   },
   {
+    id: 'reveil-4h',
+    href: '/blog/reveil-4h-du-matin-menopause',
+    tag: 'Sommeil & ménopause',
+    title: 'Réveil à 4h du matin en (pré)ménopause',
+    teaser: 'Pourquoi ces réveils arrivent à la quarantaine, et 7 gestes naturels pour retrouver tes nuits.',
+  },
+  {
     id: 'sommeil-hormones',
     href: '/blog#sommeil-hormones',
     tag: 'Sommeil',
